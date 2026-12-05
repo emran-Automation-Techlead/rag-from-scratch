@@ -1,0 +1,13 @@
+IT Service Policy
+
+Password Resets
+Password resets are handled through the self-service portal. Users must verify identity with multi-factor authentication before a reset link is issued. Reset links expire after fifteen minutes. After five failed login attempts the account is locked for thirty minutes, and the service desk can unlock it early after verifying the user's identity by phone.
+
+VPN Access
+VPN access requires a manager-approved ticket and a compliant device. Devices are checked for disk encryption and an up-to-date antivirus agent before the VPN profile is pushed. VPN sessions disconnect automatically after twelve hours and must be re-authenticated.
+
+Incident Management
+Priority one incidents must be acknowledged within fifteen minutes and resolved within four hours. The incident manager sends stakeholder updates every thirty minutes until service is restored. Priority two incidents must be acknowledged within one hour and resolved within one business day. A post-incident review is held within five working days of every priority one incident.
+
+Software Installation
+Employees may install software only from the approved company catalogue. Requests for software outside the catalogue go through a security review that normally takes three business days.
